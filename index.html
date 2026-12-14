@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>자연 카페 | 따뜻한 커피 한 잔의 여유</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Malgun Gothic', '맑은 고딕', sans-serif; color: #3b2a1a; background: #fdf8f0; line-height: 1.6; }
+    header { position: sticky; top: 0; background: rgba(253,248,240,0.95); border-bottom: 1px solid #ead9bd; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+    header .logo { font-weight: bold; font-size: 20px; color: #7a4a22; }
+    nav a { margin-left: 18px; color: #3b2a1a; text-decoration: none; font-size: 15px; }
+    nav a:hover { color: #c0763a; }
+    .hero { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 40px 24px; background: linear-gradient(rgba(59,42,26,0.55), rgba(59,42,26,0.55)), #c89f6b; color: #fff; }
+    .hero h1 { font-size: 40px; margin-bottom: 16px; }
+    .hero p { font-size: 18px; margin-bottom: 28px; }
+    .btn { display: inline-block; background: #fff8e7; color: #7a4a22; padding: 12px 28px; border-radius: 999px; text-decoration: none; font-weight: bold; }
+    section { padding: 64px 24px; max-width: 960px; margin: 0 auto; }
+    section h2 { text-align: center; font-size: 28px; margin-bottom: 36px; color: #7a4a22; }
+    .menu-grid, .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+    .card { background: #fff; border: 1px solid #ead9bd; border-radius: 12px; padding: 24px; text-align: center; }
+    .card .price { color: #c0763a; font-weight: bold; margin-top: 8px; }
+    .info-grid div { background: #fff; border-radius: 12px; padding: 24px; border: 1px solid #ead9bd; }
+    .info-grid h3 { margin-bottom: 8px; color: #7a4a22; }
+    footer { text-align: center; padding: 28px; font-size: 14px; color: #7a6a5a; background: #f3e9d2; }
+    @media (max-width: 600px) { .hero h1 { font-size: 30px; } nav a { margin-left: 10px; font-size: 13px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">자연 카페</div>
+    <nav>
+      <a href="#menu">메뉴</a>
+      <a href="#info">오시는 길</a>
+      <a href="#contact">문의</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>따뜻한 커피 한 잔의 여유</h1>
+    <p>매일 아침 직접 로스팅한 원두로 내리는 특별한 커피를 만나보세요.</p>
+    <a class="btn" href="#menu">메뉴 보기</a>
+  </div>
+
+  <section id="menu">
+    <h2>대표 메뉴</h2>
+    <div class="menu-grid">
+      <div class="card"><h3>아메리카노</h3><p>깔끔하고 진한 기본 커피</p><div class="price">4,500원</div></div>
+      <div class="card"><h3>카페라떼</h3><p>부드러운 우유와 에스프레소</p><div class="price">5,000원</div></div>
+      <div class="card"><h3>바닐라 라떼</h3><p>달콤한 바닐라 시럽을 더한 라떼</p><div class="price">5,500원</div></div>
+      <div class="card"><h3>수제 레몬에이드</h3><p>직접 만든 레몬청으로 상큼하게</p><div class="price">5,000원</div></div>
+    </div>
+  </section>
+
+  <section id="info">
+    <h2>매장 안내</h2>
+    <div class="info-grid">
+      <div><h3>영업 시간</h3><p>매일 08:00 – 21:00<br>(연중무휴)</p></div>
+      <div><h3>오시는 길</h3><p>서울특별시 예시구 예시로 123<br>지하철 예시역 3번 출구 도보 5분</p></div>
+      <div><h3>주차</h3><p>건물 뒤편 주차장 2시간 무료</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>문의</h2>
+    <p style="text-align:center;">전화: 02-000-0000 · 이메일: hello@cafe.example</p>
+  </section>
+
+  <footer>© 2026 자연 카페. All rights reserved.</footer>
+</body>
+</html>
